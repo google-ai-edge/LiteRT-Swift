@@ -56,25 +56,25 @@ let package = Package(
     // The Prebuilt Binary Target
     .binaryTarget(
       name: "CLiteRT",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.4.1/CLiteRT.xcframework.zip",
-      checksum: "e75ec6718f308ee131186f00bcf40d88e9d95d8926f9d9f52fa6edc9d9f43c68"
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/CLiteRT.xcframework.zip",
+      checksum: "753b84cf1cd12224937516ab2745dbb7c98b728478ad8fe88be4e1d5695ae2a3"
     ),
     .binaryTarget(
       name: "CLiteRT_mac",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.4.1/CLiteRT_mac.xcframework.zip",
-      checksum: "26a209429985671d3ba2804261e38ce7d3ed83354d87de3b33472c10ca71aea2"
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/CLiteRT_mac.xcframework.zip",
+      checksum: "10530d8f9de5e725d0daadb3a940943646f499d59531ba155e564cad27404d89"
     ),
     // Static build of the C API for C and Objective-C consumers (iOS only).
     .binaryTarget(
       name: "CLiteRT_static",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.4.1/CLiteRT_static.xcframework.zip",
-      checksum: "7f77f3c42aa45b04e00d0e2148e65442c97f75cb07c6227fd47f4e28a850f847"
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/CLiteRT_static.xcframework.zip",
+      checksum: "4ca8fd238481f600aece592720921e4922176cffb6a3841d60cf7a6cce1888e2"
     ),
     // Optional GPU Accelerator Plugin Target
     .binaryTarget(
       name: "LiteRtMetalAccelerator",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.4.1/LiteRtMetalAccelerator.xcframework.zip",
-      checksum: "eb984375967dac4be077b5d0c008342d8ac987875af71a90d75829738b163ea9"
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/LiteRtMetalAccelerator.xcframework.zip",
+      checksum: "bea9413337ab8a54922d8c5a1031c22bf79cf61fcfd1c0bce7d6804d764b60d3"
     ),
     // The Swift Wrapper Target
     .target(
@@ -88,8 +88,8 @@ let package = Package(
     // The Prebuilt TensorFlow Lite C Binary Target
     .binaryTarget(
       name: "TensorFlowLiteC",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.4.1/TensorFlowLiteC.xcframework.zip",
-      checksum: "1f75af023dd61b29e112df2d0acf1e4c867b84971341849a183d93a9697677eb"
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/TensorFlowLiteC.xcframework.zip",
+      checksum: "0fb8e5ff99cf2f566655f611589f8b02147670f67ed1ee9e23aa9318c8c7c0b7"
     ),
     // The TensorFlow Lite Swift Wrapper Target
     .target(
