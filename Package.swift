@@ -56,25 +56,25 @@ let package = Package(
     // The Prebuilt Binary Target
     .binaryTarget(
       name: "CLiteRT",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/CLiteRT.xcframework.zip",
-      checksum: "753b84cf1cd12224937516ab2745dbb7c98b728478ad8fe88be4e1d5695ae2a3"
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.1/CLiteRT.xcframework.zip",
+      checksum: "a443f6f3ddd1068e1ef766166e4133322eeb68a2416d5f4f55097ee666b4428b"
     ),
     .binaryTarget(
       name: "CLiteRT_mac",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/CLiteRT_mac.xcframework.zip",
-      checksum: "10530d8f9de5e725d0daadb3a940943646f499d59531ba155e564cad27404d89"
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.1/CLiteRT_mac.xcframework.zip",
+      checksum: "8e9e28e08146bf945d16c55946caa334c939f07834e7e8048ce0cf01074e0b70"
     ),
     // Static build of the C API for C and Objective-C consumers (iOS only).
     .binaryTarget(
       name: "CLiteRT_static",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/CLiteRT_static.xcframework.zip",
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.1/CLiteRT_static.xcframework.zip",
       checksum: "4ca8fd238481f600aece592720921e4922176cffb6a3841d60cf7a6cce1888e2"
     ),
     // Optional GPU Accelerator Plugin Target
     .binaryTarget(
       name: "LiteRtMetalAccelerator",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/LiteRtMetalAccelerator.xcframework.zip",
-      checksum: "bea9413337ab8a54922d8c5a1031c22bf79cf61fcfd1c0bce7d6804d764b60d3"
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.1/LiteRtMetalAccelerator.xcframework.zip",
+      checksum: "9164e1f2314075da84f0cd3bd6df612d1dbfb3c6454643e07f287a49b7d87be4"
     ),
     // The Swift Wrapper Target
     .target(
@@ -88,7 +88,7 @@ let package = Package(
     // The Prebuilt TensorFlow Lite C Binary Target
     .binaryTarget(
       name: "TensorFlowLiteC",
-      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.0/TensorFlowLiteC.xcframework.zip",
+      url: "https://github.com/google-ai-edge/LiteRT/releases/download/v2.5.1/TensorFlowLiteC.xcframework.zip",
       checksum: "0fb8e5ff99cf2f566655f611589f8b02147670f67ed1ee9e23aa9318c8c7c0b7"
     ),
     // The TensorFlow Lite Swift Wrapper Target
